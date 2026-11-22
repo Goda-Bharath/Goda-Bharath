@@ -56,20 +56,45 @@
 - Postman
 
 ---
-
-## 🚀 Projects
+## 🚀 Featured Projects
 
 ### ✈️ TripPilot – Travel Booking System
-Django + React.js + SQL
 
-A full-stack travel booking application with authentication,
-CRUD operations, REST APIs and a responsive React frontend.
+**Tech Stack:** Django | React.js | SQL | REST APIs
+
+A full-stack travel booking application designed to simplify travel planning and booking management through a user-friendly web interface.
+
+**Key Features:**
+- User authentication and account management.
+- CRUD operations for managing travel-related data.
+- RESTful API integration between Django and React.
+- Responsive frontend for an improved user experience.
+- Database integration for storing and managing application data.
 
 ### 🧪 LabFlow – Laboratory Management System
-React + Django REST Framework + PostgreSQL
 
-A laboratory management platform designed to manage samples,
-tests, inventory, equipment and laboratory operations.
+**Tech Stack:** React.js | Django REST Framework | PostgreSQL
+
+A web-based laboratory management platform designed to digitize and streamline laboratory operations by reducing dependence on manual records and spreadsheets.
+
+**Key Features:**
+- Sample registration and tracking.
+- Laboratory test management.
+- Inventory and equipment management.
+- Client and laboratory record management.
+- Dashboard for monitoring laboratory activities.
+- REST API integration between frontend and backend.
+- PostgreSQL database for structured data management.
+
+### 🎯 Project Goals
+
+- Build practical full-stack applications to solve real-world workflow problems.
+- Develop skills in frontend development, backend engineering and database management.
+- Explore opportunities to build technology solutions for business and healthcare environments.
+
+---
+
+**More projects and improvements are coming soon!**
 
 ---
 
