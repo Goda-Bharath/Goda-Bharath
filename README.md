@@ -11,7 +11,7 @@
 
 ---
 
-## 🚀 About Me
+ 🚀 About Me
 
 🌱 Currently learning and improving my Full Stack Development skills  
 💻 Interested in Python, Django, React.js & Web Development  
@@ -23,15 +23,15 @@
 
 ---
 
-## 🛠️ Skills & Technologies
+ 🛠️ Skills & Technologies
 
-### 💻 Programming
+ 💻 Programming
 - Python
 - JavaScript
 - TypeScript
 - SQL
 
-### 🌐 Frontend
+🌐 Frontend
 - HTML5
 - CSS3
 - React.js
